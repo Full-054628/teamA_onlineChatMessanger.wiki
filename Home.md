@@ -15,6 +15,8 @@ graph TD
     G --> Z[チャット終了]
 ```
 
+### チャットルーム作成
+
 ```mermaid
 sequenceDiagram
     participant Client
